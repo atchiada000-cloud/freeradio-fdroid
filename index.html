@@ -1,5 +1,67 @@
 <!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=repo/">
-<title>FreeRadio Beta</title>
-<p><a href="repo/">FreeRadio Beta F-Droid repository</a></p>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreeRadio beta · Atchex Apps</title>
+<meta name="description" content="Free live radio and podcasts for Android. No account, ads or tracking. Join the beta through F-Droid.">
+<meta property="og:title" content="FreeRadio beta">
+<meta property="og:description" content="Free live radio and podcasts for Android. No account, ads or tracking. Join the beta through F-Droid.">
+<meta property="og:image" content="https://atchiada000-cloud.github.io/freeradio-fdroid/repo/icons/icon.png">
+<meta name="theme-color" content="#101312">
+<link rel="icon" href="repo/icons/icon.png">
+<style>
+  :root { color-scheme: dark; --bg: #0b0d0c; --card: #141816; --line: #232a27; --text: #e8eeeb; --muted: #9aa6a1; --accent: #1db9a0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+  header { display: flex; gap: 1rem; align-items: center; }
+  header img { width: 72px; height: 72px; border-radius: 18px; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
+  .tag { color: var(--muted); margin: .25rem 0 0; }
+  p.lead { margin: 1.5rem 0; }
+  .btn { display: block; text-align: center; text-decoration: none; font-weight: 600; padding: .95rem 1rem; border-radius: 999px; }
+  .primary { background: var(--accent); color: #04211c; font-size: 1.1rem; }
+  .secondary { border: 1px solid var(--line); color: var(--text); margin-top: .75rem; }
+  ol { padding-left: 1.25rem; margin: 2rem 0; }
+  li { margin: .6rem 0; }
+  li strong { color: var(--text); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.25rem; margin-top: 2rem; }
+  .qr { display: flex; gap: 1rem; align-items: center; }
+  .qr img { width: 140px; height: 140px; background: #fff; border-radius: 8px; padding: 6px; flex: none; }
+  .small { color: var(--muted); font-size: .9rem; }
+  code { font-size: .8rem; word-break: break-all; color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="repo/icons/icon.png" alt="">
+    <div>
+      <h1>FreeRadio beta</h1>
+      <p class="tag">Free live radio and podcasts. No account, ads or tracking.</p>
+    </div>
+  </header>
+
+  <p class="lead">Open this page on your Android phone. Install F-Droid, add the Atchex Apps repository, then install FreeRadio. Updates arrive through F-Droid.</p>
+
+  <a class="btn primary" href="fdroidrepos://atchiada000-cloud.github.io/freeradio-fdroid/repo?fingerprint=7D8D0E3E132C11DC451E2F77516D5A8B39E272838C63097682063B7671990F01">Add to F-Droid</a>
+  <a class="btn secondary" href="https://f-droid.org/F-Droid.apk">Get F-Droid first</a>
+
+  <ol>
+    <li><strong>Get F-Droid.</strong> Tap “Get F-Droid first”, open the download and allow your browser to install apps when Android asks.</li>
+    <li><strong>Add the repository.</strong> Come back here and tap “Add to F-Droid”, then “Add repository”.</li>
+    <li><strong>Install FreeRadio.</strong> In F-Droid, search for FreeRadio (or open the repository and tap “Show apps”), then Install. Allow F-Droid to install apps when asked.</li>
+  </ol>
+
+  <div class="card qr">
+    <img src="repo/index.png" alt="QR code for the Atchex Apps F-Droid repository">
+    <div class="small">On a computer? In F-Droid go to <strong>Settings → Repositories → +</strong> and scan this code.</div>
+  </div>
+
+  <p class="small" style="margin-top:2rem">Repository fingerprint (SHA-256):<br><code>7D8D0E3E132C11DC451E2F77516D5A8B39E272838C63097682063B7671990F01</code></p>
+  <p class="small">This is a beta, so please report anything that doesn't work.</p>
+</main>
+</body>
+</html>
