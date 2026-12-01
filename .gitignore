@@ -1,0 +1,8 @@
+# Publish only the generated repository. Everything else here is private:
+# keystore.p12 and config.yml hold the repository signing key and its password.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/repo/
+/repo/status/
